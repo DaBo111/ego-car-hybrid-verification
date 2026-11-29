@@ -1,0 +1,27 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.upa
+
+# Slide sources and images (the compiled slides are Presentation.pdf)
+Presentation.tex
+Pics/
+
+# Proof drafts (the final model and proof are in 41_03062026.kyx)
+almostdone.txt
+midproof.txt
+done.txt
+
+# Older diagram versions (the latest export is ego-car-automaton.png)
+egoCarSafety (2).drawio
+egoCarSafety_fin.drawio.png
+egoCarSafety_fin.drawio (1).png

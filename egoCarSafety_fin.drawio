@@ -1,0 +1,270 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="mBDdAenKuwNVJAw6IjG7">
+    <mxGraphModel dx="2528" dy="1008" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="htS9vptBbK1242Pv9Qi8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l$$" vertex="1">
+          <mxGeometry height="50" width="240" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cruising" vertex="1">
+          <mxGeometry height="30" width="60" x="330" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$ 0 \leq v_l \leq v_{max} \\ \wedge \\ d_{brake} &amp;lt; x_l - x_e$$" vertex="1">
+          <mxGeometry height="100" width="240" x="340" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="385" as="sourcePoint" />
+            <mxPoint x="820" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="react_brake" vertex="1">
+          <mxGeometry height="30" width="60" x="670" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$x_l - x_e = d_{brake}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="670" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c= 0; ?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="670" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l, c&#39; = 1$$" vertex="1">
+          <mxGeometry height="50" width="240" x="820" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reacting_Braking" vertex="1">
+          <mxGeometry height="30" width="60" x="830" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-14" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940.2413793103449" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$ 0 \leq v_l \leq v_{max} \\ \wedge \\ C &amp;gt; c$$" vertex="1">
+          <mxGeometry height="100" width="240" x="820" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="brake" vertex="1">
+          <mxGeometry height="30" width="60" x="980" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c $$" vertex="1">
+          <mxGeometry height="30" width="60" x="980" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := -b_{max}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="980" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#454571,#454571);strokeColor=light-dark(#000000,#FFFFFF);gradientColor=none;" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l$$" vertex="1">
+          <mxGeometry height="50" width="240" x="820" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Braking" vertex="1">
+          <mxGeometry height="30" width="60" x="830" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-54" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#454571,#454571);strokeColor=light-dark(#000000,#FFFFFF);gradientColor=none;" value="$$0 &amp;lt; v_e \wedge 0 \leq v_l \leq v_{max} \\ \wedge \\ (x_l - x_e \leq d_{follow}\vee v_e &amp;gt; 0)$$" vertex="1">
+          <mxGeometry height="100" width="240" x="820" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="660" />
+              <mxPoint x="1130" y="660" />
+              <mxPoint x="1130" y="755" />
+            </Array>
+            <mxPoint x="1060" y="680" as="sourcePoint" />
+            <mxPoint x="1060" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="stopped" vertex="1">
+          <mxGeometry height="30" width="60" x="1130" y="667.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$v_e = 0$$" vertex="1">
+          <mxGeometry height="30" width="60" x="1130" y="687.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := 0$$" vertex="1">
+          <mxGeometry height="30" width="60" x="1130" y="717.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="react_follow" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$x_l - x_e &amp;gt; d_{follow} \wedge v_e = 0 $$" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#454571,#454571);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l, c&#39; = 1$$" vertex="1">
+          <mxGeometry height="50" width="240" x="330" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reacting_Accelerate_braking" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-63" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#454571,#454571);" value="$$0 &amp;lt; v_e \wedge 0 \leq v_l \leq v_{max} \\ \wedge \\C &amp;gt; c $$" vertex="1">
+          <mxGeometry height="100" width="240" x="330" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="accelerate" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="637.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c $$" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="657.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := a_{etmp}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="190" y="687.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-95" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-101">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-0.28571428571422075" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l$$" vertex="1">
+          <mxGeometry height="50" width="240" x="-120" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Accelerating" vertex="1">
+          <mxGeometry height="30" width="60" x="-110" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-76" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-0.0434782608695059" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$ v_e &amp;lt; v_{max} - a_{e}\tau \wedge 0 \leq v_l \leq v_{max} \\ \wedge \\ x_l - x_e &amp;gt; d_{follow}$$" vertex="1">
+          <mxGeometry height="100" width="240" x="-120" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c:= 0; a_{etmp} := \frac{v_{max}-v_e}{\tau};\\?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="687.5" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reaching_dfl" vertex="1">
+          <mxGeometry height="30" width="60" x="50" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c:= 0; ?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l, c&#39; = 1$$" vertex="1">
+          <mxGeometry height="50" width="240" x="-120" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reacting_dfollow" vertex="1">
+          <mxGeometry height="30" width="60" x="-110" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-84" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-87">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="269.9999999999998" y="1020.1428571428573" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$ 0 \leq v_l \leq v_{max} \\ \wedge \\ C &amp;gt; c$$" vertex="1">
+          <mxGeometry height="100" width="240" x="-120" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-85" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l$$" vertex="1">
+          <mxGeometry height="50" width="240" x="330" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cruising&#39;" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-91" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="1020" />
+              <mxPoint x="1220" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#917357,#917357);" value="$$ 0 \leq v_l \leq v_{max} \\ \wedge\\ d_{brake} &amp;lt; x_l - x_e \leq d_{follow} $$" vertex="1">
+          <mxGeometry height="100" width="240" x="330" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="stop_accelerate" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-89" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c $$" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-90" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := 0$$" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="react_brake&#39;" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$x_l - x_e = d_{brake}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c= 0; ?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reaching_vlim" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-97" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$x_l - x_e \leq d_{follow} \wedge v_e &amp;lt; v_{max} - a_e\tau$$" vertex="1">
+          <mxGeometry height="30" width="60" x="50" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-98" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c:= 0; ?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="40" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="CflHSaf2SpbEZNvrSptV-5" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="220" />
+              <mxPoint x="940" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$x_e&#39; = v_e, v_e&#39; = a_e, x_l&#39; = v_l, v_l&#39; = a_l, c&#39; = 1$$" vertex="1">
+          <mxGeometry height="50" width="240" x="-120" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reacting_vlim" vertex="1">
+          <mxGeometry height="30" width="60" x="-110" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-103" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZomhZfp6sZPxjNZoMyiM-17" edge="1" parent="1" source="htS9vptBbK1242Pv9Qi8-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="htS9vptBbK1242Pv9Qi8-87">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-260" y="385" />
+              <mxPoint x="-260" y="1150" />
+              <mxPoint x="450" y="1150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#7B4B4B,#7B4B4B);" value="$$ 0 \leq v_l \leq v_{max} \\ \wedge \\ C &amp;gt; c$$" vertex="1">
+          <mxGeometry height="100" width="240" x="-120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reached" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c \wedge v_e = v_{max} \wedge x_l - x_e &amp;gt; d_{follow}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-106" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := 0$$" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$v_e = v_{max} - a_{e}\tau&amp;nbsp; &amp;nbsp;$$" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-108" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="react_try_follow&#39;&#39;" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-109" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$x_l - x_e &amp;gt; d_{follow} $$" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="htS9vptBbK1242Pv9Qi8-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *; c:= 0; \\a_{etmp} := \frac{v_{max}-v_e}{\tau};?(0 &amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry height="30" width="60" x="770" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="ZomhZfp6sZPxjNZoMyiM-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reached&#39;" vertex="1">
+          <mxGeometry height="30" width="60" x="-230" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="ZomhZfp6sZPxjNZoMyiM-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c \wedge x_l - x_e \leq d_{follow}$$" vertex="1">
+          <mxGeometry height="30" width="60" x="-230" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ZomhZfp6sZPxjNZoMyiM-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$a_e := 0$$" vertex="1">
+          <mxGeometry height="30" width="60" x="-230" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="Ov6OHsjoDSgKQfZ382Ig-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="react_try_follow&#39;&#39;&#39;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Ov6OHsjoDSgKQfZ382Ig-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C = c\wedge v_e &amp;lt; v_{max} \wedge x_l - x_e &amp;gt; d_{follow}&amp;nbsp; $$" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="Ov6OHsjoDSgKQfZ382Ig-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$C := *;c := 0 ; a_e := 0;\\?(0&amp;lt; C &amp;lt; \tau)$$" vertex="1">
+          <mxGeometry width="60" x="440" y="197" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
