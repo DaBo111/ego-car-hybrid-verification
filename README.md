@@ -6,7 +6,7 @@ A hybrid systems verification project. I designed a controller for an **ego car 
 
 In KeYmaera X terms, the postcondition is `0 <= ve & ve <= vmax & xl - xe > 0`.
 
-This was my course project for **Hybrid Systems Verification** at Institut Polytechnique de Paris (2026).
+This was my course project for **CSC_52070_EP** (hybrid systems verification) at École Polytechnique (2026).
 
 📄 [Report ("Project: A funny car")](Hybrid_verification_Project.pdf) · 🖥️ [Slides](Presentation.pdf) · 🗺️ [Automaton diagram](ego-car-automaton.png)
 
